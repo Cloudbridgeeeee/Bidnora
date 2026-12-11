@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /workspace
+
+Sitemap: https://bidnora.site/sitemap.xml

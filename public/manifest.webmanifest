@@ -1,0 +1,16 @@
+{
+  "name": "Bidnora",
+  "short_name": "Bidnora",
+  "description": "AI tender review software that extracts requirements and maps every bid submission against a review checklist, flagging missing evidence and inconsistent claims with source references for procurement officers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ed",
+  "theme_color": "#f6f3ed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
