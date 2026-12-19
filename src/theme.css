@@ -1,31 +1,34 @@
-/* Generated from src/config/business.ts — edit the theme there. */
+/* Brand tokens for Bidnora. Prussian blue and clay: the weight of a formal document with a warm reviewer's mark.
+   Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Newsreader", ui-serif, Georgia, serif;
-  --font-sans: "Inter Tight", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-display: "Public Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f6f3ed;
-  --color-surface: #fffdf8;
-  --color-raised: #ece6db;
-  --color-ink: #1b1714;
-  --color-soft: #564d45;
-  --color-faint: #8d8379;
-  --color-line: #2b221b;
-  --color-accent: #8e2c3a;
-  --color-accent2: #2c5a8a;
-  --color-accent3: #c39a2a;
-  --color-on-accent: #fff8f6;
-  --color-good: #3b8457;
-  --color-warn: #bf8618;
-  --color-bad: #b8322f;
+  --color-canvas: #f6f4f0;
+  --color-surface: #fcfbf9;
+  --color-raised: #e6e4e2;
+  --color-ink: #0f1622;
+  --color-soft: #50545c;
+  --color-faint: #8e9093;
+  --color-line: #0f1622;
+  --color-accent: #233a5e;
+  --color-accent2: #f0b37e;
+  --color-accent3: #f4dec9;
+  --color-mint: #dbdcdd;
+  --color-deep: #192a44;
+  --color-on-accent: #f6f4f0;
+  --color-good: #2f7d5b;
+  --color-warn: #c98a1e;
+  --color-bad: #c2412d;
 
-  --radius-card: 8px;
-  --radius-ctl: 6px;
-  --radius-btn: 6px;
+  --radius-card: 22px;
+  --radius-ctl: 12px;
+  --radius-btn: 999px;
 }
 
 :root {
   color-scheme: light;
-  --display-weight: 500;
-  --display-tracking: -0.02em;
+  --display-weight: 650;
+  --display-tracking: -0.03em;
 }

@@ -1,4 +1,4 @@
-# Bidnora — proposed AWS architecture
+# Bidnora: proposed AWS architecture
 
 Bidnora is designed on AWS so large submissions are processed securely, sensitive bid documents stay isolated per tender, and every finding can be traced back to its source page.
 
@@ -59,20 +59,20 @@ Drafts plain-language summaries of confirmed findings for evaluation reports, gr
 
 ## Principles
 
-- **Sealed by tender** — Each tender's documents are isolated, with access limited to its review team.
-- **Traceable to the page** — Every finding links to the passage it came from.
-- **Nothing is overwritten** — Original submissions are versioned and never altered.
+- **Sealed by tender**. Each tender's documents are isolated, with access limited to its review team.
+- **Traceable to the page**. Every finding links to the passage it came from.
+- **Nothing is overwritten**. Original submissions are versioned and never altered.
 
 ## Safeguards
 
-- **Officials decide** — Eligibility and award decisions stay with procurement officials and committees.
-- **Source on every flag** — Each finding shows the page and passage it is based on, so reviewers can verify it.
-- **Flags, not verdicts** — Similarity and conflict flags prompt examination; they do not imply wrongdoing.
-- **Confidential handling** — Bid documents are encrypted, access-controlled and logged throughout.
+- **Officials decide**. Eligibility and award decisions stay with procurement officials and committees.
+- **Source on every flag**. Each finding shows the page and passage it is based on, so reviewers can verify it.
+- **Flags, not verdicts**. Similarity and conflict flags prompt examination; they do not imply wrongdoing.
+- **Confidential handling**. Bid documents are encrypted, access-controlled and logged throughout.
 
 ## MVP scope
 
-We start with a live or recently closed tender. Bidnora extracts the requirements, maps each submission, and your reviewers confirm every finding — producing a review annex you can compare with your current process.
+We start with a live or recently closed tender. Bidnora extracts the requirements, maps each submission, and your reviewers confirm every finding, producing a review annex you can compare with your current process.
 
 - Tender requirement extraction
 - Submission evidence mapping
