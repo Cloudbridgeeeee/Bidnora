@@ -4,8 +4,8 @@
   "description": "AI tender review software that extracts requirements and maps every bid submission against a review checklist, flagging missing evidence and inconsistent claims with source references for procurement officers.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6f4f0",
-  "theme_color": "#f6f4f0",
+  "background_color": "#f4efe6",
+  "theme_color": "#f4efe6",
   "icons": [
     {
       "src": "/favicon.svg",
